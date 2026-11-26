@@ -159,12 +159,10 @@
 
 		<!-- Konten Teks & Poin Keunggulan -->
 		<div class="relative z-10 my-auto max-w-lg space-y-6 pt-4 pb-8">
-			<!-- Brand Title & Icon (Tanpa Kotak Pembungkus) -->
-			<div class="flex items-center gap-3">
-				<div class="flex h-10 w-10 items-center justify-center rounded-2xl bg-white/20 text-white shadow-xs backdrop-blur-sm border border-white/20">
-					<WashingMachine class="h-5 w-5" />
-				</div>
-				<span class="text-sm font-bold tracking-wide text-white">CELANA – Cellix Laundry Management</span>
+			<!-- Brand Title & Icon (Tanpa Kotak) -->
+			<div class="flex items-center gap-2.5 text-white">
+				<WashingMachine class="h-6 w-6 shrink-0 text-white" />
+				<span class="text-sm sm:text-base font-bold tracking-wide">CELANA – Cellix Laundry Management</span>
 			</div>
 
 			<!-- Main Headline -->
@@ -271,9 +269,9 @@
 							aria-label={showPassword ? 'Sembunyikan password' : 'Tampilkan password'}
 						>
 							{#if showPassword}
-								<Eye class="h-4 w-4" />
-							{:else}
 								<EyeOff class="h-4 w-4" />
+							{:else}
+								<Eye class="h-4 w-4" />
 							{/if}
 						</button>
 					</div>
